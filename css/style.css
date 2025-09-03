@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* ele deixa alinhado tudo, se não vai pra linha de baixo3333333333*/
+    gap: 20px;
+    padding-top: 300px;
+}
+.card{
+    width: 360px;
+    border: 1px #cccccc solid;
+    border-radius: 5px;
+}
+.card-image{
+    width: 100%;
+    border-radius: 5px;
+}
+.card-title{
+    text-align: center;
+}
+.card-description{
+    margin-block: 20px;
+    text-align: justify;
+}
+.container-text{
+padding: 30px;
+}
+.card-button {
+    width: 100%;
+    padding: 10px;
+    background-color: blue;
+    color: #cccccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.card-button:hover{
+    background-color: rgb(83, 0, 179);
+}
